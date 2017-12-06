@@ -1,4 +1,4 @@
-# Welcome to the MTime wiki!
+## Welcome to the MTime wiki!
 
 1. 图片加载问题 <br>
 spring_boot静态资源映射从本地硬盘读取图片 <br>
